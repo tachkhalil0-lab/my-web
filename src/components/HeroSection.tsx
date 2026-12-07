@@ -57,7 +57,7 @@ export function HeroSection() {
           <div className="flex flex-col lg:col-span-6">
             <div className="flex flex-1 flex-col overflow-hidden rounded-xl border border-white/15 bg-[#0F2342]">
               <ResilientImage
-                src="/src/assets/images/hero_security_console_1796652619410.jpg"
+             src={heroSecurityConsoleImg}
                 alt="Laptop displaying the Bitdefender GravityZone business endpoint security management console"
                 fallbackTitle="Bitdefender GravityZone Business Console"
                 containerClassName="aspect-[4/3] w-full flex-1"
