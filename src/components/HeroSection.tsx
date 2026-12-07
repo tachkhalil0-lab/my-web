@@ -1,4 +1,4 @@
-import heroSecurityConsoleImg from '../assets/image/hero_security_console_1796652619410.jpg';
+import heroSecurityConsoleImg from '../images/hero_security_console_1796652619410.jpg';
 import { ArrowUpRight } from 'lucide-react';
 import { BITDEFENDER_AFFILIATE_URL } from '../constants/links';
 import { ResilientImage } from './ResilientImage';
